@@ -1,0 +1,60 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "name": "Jose",
+      "email": "asd@asd.asd",
+      "password": "asd123",
+      "is_admin": false
+    },
+    {
+      "id": "2",
+      "name": "Samuel",
+      "email": "dsa@dsa.dsa",
+      "password": "dsa123",
+      "is_admin": true
+    },
+    {
+      "id": "c542",
+      "name": "qwe",
+      "email": "qwe@qwe.qwe",
+      "password": "qwe123",
+      "is_admin": false
+    }
+  ],
+  "tareas": [
+    {
+      "id": "1",
+      "name": "Update Documentation",
+      "assignee": "Jose Rodriguez",
+      "status": "In Progress",
+      "priority": "Medium",
+      "dueDate": "Oct 24, 2023",
+      "id_user": 1
+    },
+    {
+      "id": "2",
+      "name": "Fix Login Authentication",
+      "assignee": "Raj Patel",
+      "status": "Pending",
+      "priority": "High",
+      "dueDate": "Oct 22, 2023"
+    },
+    {
+      "id": "3",
+      "name": "Quarterly Review",
+      "assignee": "Michelle O.",
+      "status": "Completed",
+      "priority": "Low",
+      "dueDate": "Oct 20, 2023"
+    },
+    {
+      "id": "4",
+      "name": "Database Optimization",
+      "assignee": "Carlos M.",
+      "status": "In Progress",
+      "priority": "High",
+      "dueDate": "Oct 25, 2023"
+    }
+  ]
+}
